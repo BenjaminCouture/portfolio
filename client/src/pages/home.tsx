@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Mail, Linkedin, Twitter, ChevronDown, MapPin, Briefcase, TrendingUp, Globe } from "lucide-react";
-import heroImage from "@assets/generated_images/Abstract_architectural_shapes_for_a_venture_builder_portfolio._b86b035f.png";
+import heroImage from "@assets/Ben_1763609736848.jpg";
 import { ProjectCard } from "@/components/project-card";
 
 export default function Home() {
@@ -84,7 +84,7 @@ export default function Home() {
             <div className="absolute -inset-4 border border-primary/20 z-0" />
             <img 
               src={heroImage} 
-              alt="Abstract Architectural Form" 
+              alt="Benjamin Couture" 
               className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-1000 ease-in-out"
             />
           </motion.div>
