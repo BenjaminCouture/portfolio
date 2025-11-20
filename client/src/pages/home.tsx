@@ -18,9 +18,9 @@ export default function Home() {
       link: "https://www.thestartupgraveyard.com/"
     },
     {
-      title: "Venture Insights",
+      title: "Substack",
       category: "Newsletter",
-      description: "Sharing weekly insights on entrepreneurship, product development, and startup growth strategies for early-stage founders."
+      description: "Writing about tech, startups, and markets. I like making yearly predictions."
     }
   ];
 
