@@ -1,123 +1,101 @@
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Mail, Linkedin, Twitter, Github, ChevronDown } from "lucide-react";
-import avatarImage from "@assets/generated_images/Stylized_3D_abstract_avatar_for_a_developer_portfolio._30c25510.png";
-import { ProjectCard as ProjectCardComponent } from "@/components/project-card";
+import { ArrowRight, Mail, Linkedin, Twitter, ChevronDown, MapPin, Briefcase, TrendingUp, Globe } from "lucide-react";
+import heroImage from "@assets/generated_images/Abstract_architectural_shapes_for_a_venture_builder_portfolio._b86b035f.png";
+import { ProjectCard } from "@/components/project-card";
 
 export default function Home() {
   const projects = [
     {
-      title: "Nebula Dashboard",
-      description: "A high-performance analytics platform visualizing real-time data streams with WebGL.",
-      tags: ["React", "Three.js", "Node.js", "WebSockets"],
-      link: "#",
-      github: "#"
+      title: "AI Endurance Coach",
+      category: "AI Consumer App",
+      description: "Building an AI-powered consumer app that helps triathletes achieve their goals through personalized, adaptive training plans."
     },
     {
-      title: "Vortex UI",
-      description: "An open-source component library focused on glassmorphism and fluid animations.",
-      tags: ["TypeScript", "Tailwind CSS", "Framer Motion"],
-      link: "#",
-      github: "#"
+      title: "The Startup Graveyard",
+      category: "Writing & Research",
+      description: "Writing about startup failures, lessons learned, and insights from the entrepreneurial journey to help founders avoid common pitfalls."
     },
     {
-      title: "Echo Chat",
-      description: "End-to-end encrypted messaging application with decentralized storage.",
-      tags: ["Rust", "React Native", "IPFS"],
-      link: "#",
-      github: "#"
-    },
-    {
-      title: "Lumina CMS",
-      description: "Headless CMS built for static site generators with live visual editing.",
-      tags: ["Next.js", "GraphQL", "PostgreSQL"],
-      link: "#",
-      github: "#"
+      title: "Venture Insights",
+      category: "Newsletter",
+      description: "Sharing weekly insights on entrepreneurship, product development, and startup growth strategies for early-stage founders."
     }
   ];
 
-  const container = {
-    hidden: { opacity: 0 },
-    show: {
-      opacity: 1,
-      transition: {
-        staggerChildren: 0.1
-      }
-    }
-  };
-
-  const item = {
-    hidden: { opacity: 0, y: 20 },
-    show: { opacity: 1, y: 0 }
-  };
+  const expertise = [
+    { icon: <TrendingUp className="w-5 h-5" />, label: "Fintech", desc: "Financial Innovation" },
+    { icon: <Globe className="w-5 h-5" />, label: "Climatetech", desc: "Sustainable Solutions" },
+    { icon: <Briefcase className="w-5 h-5" />, label: "AI Ventures", desc: "Applied Machine Learning" },
+  ];
 
   return (
-    <div className="min-h-screen bg-background text-foreground overflow-x-hidden">
+    <div className="min-h-screen bg-background text-foreground selection:bg-primary/30 selection:text-primary-foreground">
       {/* Navigation */}
-      <nav className="fixed top-0 w-full z-50 border-b border-white/5 bg-background/80 backdrop-blur-md">
-        <div className="container mx-auto px-6 h-16 flex items-center justify-between">
-          <div className="font-display text-xl font-bold tracking-tighter">
-            benjamin<span className="text-primary">.dev</span>
+      <nav className="fixed top-0 w-full z-50 bg-background/80 backdrop-blur-sm border-b border-white/5">
+        <div className="container mx-auto px-6 h-20 flex items-center justify-between">
+          <div className="font-serif text-xl tracking-tight">
+            benjamin<span className="text-primary">.</span>
           </div>
-          <div className="hidden md:flex gap-8 text-sm font-medium text-muted-foreground">
+          <div className="hidden md:flex gap-10 text-sm font-sans tracking-wide uppercase text-muted-foreground/80">
+            <a href="#work" className="hover:text-foreground transition-colors">Work</a>
             <a href="#about" className="hover:text-foreground transition-colors">About</a>
-            <a href="#projects" className="hover:text-foreground transition-colors">Projects</a>
-            <a href="#contact" className="hover:text-foreground transition-colors">Contact</a>
+            <a href="#connect" className="hover:text-foreground transition-colors">Connect</a>
           </div>
-          <Button variant="outline" className="border-white/10 hover:bg-white/5">
-            Download CV
+          <Button variant="outline" className="rounded-none border-white/20 hover:bg-white/5 hover:text-primary transition-colors font-sans uppercase text-xs tracking-widest px-6">
+            Get in touch
           </Button>
         </div>
       </nav>
 
       {/* Hero Section */}
-      <section className="relative min-h-screen flex items-center justify-center pt-16">
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-primary/20 via-background to-background opacity-50 z-0" />
-        
-        <div className="container mx-auto px-6 z-10 grid md:grid-cols-2 gap-12 items-center">
+      <section className="relative min-h-screen flex items-center pt-20">
+        <div className="container mx-auto px-6 grid md:grid-cols-[1.2fr_0.8fr] gap-16 items-center">
           <motion.div 
-            initial={{ opacity: 0, x: -50 }}
-            animate={{ opacity: 1, x: 0 }}
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, ease: "easeOut" }}
+            className="space-y-10"
           >
-            <div className="inline-flex items-center rounded-full border border-white/10 bg-white/5 px-3 py-1 text-sm mb-6 text-primary-foreground">
-              <span className="flex h-2 w-2 rounded-full bg-primary mr-2 animate-pulse"></span>
-              Available for freelance
+            <div className="inline-block border-l-2 border-primary pl-4 py-1">
+              <p className="font-sans text-sm uppercase tracking-widest text-muted-foreground">
+                Venture Builder & Operator
+              </p>
             </div>
-            <h1 className="text-5xl md:text-7xl font-bold font-display leading-tight mb-6">
-              Building digital <br />
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-cyan-400 glow-text">
-                experiences
-              </span>
-              <br /> that matter.
+            
+            <h1 className="text-5xl md:text-7xl lg:text-8xl font-serif leading-[1.1]">
+              I build products <br/>
+              <span className="text-muted-foreground italic font-light">from 0 to 1.</span>
             </h1>
-            <p className="text-xl text-muted-foreground max-w-lg mb-8 leading-relaxed">
-              I'm Benjamin, a Full Stack Developer specializing in building exceptional digital experiences. I merge technical expertise with design sensibilities.
+            
+            <p className="text-xl md:text-2xl text-muted-foreground font-light max-w-xl leading-relaxed">
+              Chief of Staff at Diagram. Helped launch startups across fintech, climatetech, and AI. 
+              Led growth for an app that hit 500k+ users.
             </p>
-            <div className="flex flex-wrap gap-4">
-              <Button size="lg" className="bg-primary hover:bg-primary/90 text-white rounded-full px-8">
-                View Work <ArrowRight className="ml-2 h-4 w-4" />
+
+            <div className="flex gap-6 pt-4">
+              <Button size="lg" className="rounded-none bg-white text-black hover:bg-white/90 h-14 px-8 font-sans uppercase tracking-wide text-sm">
+                View Ventures
               </Button>
-              <Button size="lg" variant="outline" className="border-white/10 bg-white/5 hover:bg-white/10 rounded-full">
-                Contact Me
+              <Button size="lg" variant="link" className="text-white h-14 px-0 font-sans uppercase tracking-wide text-sm hover:text-primary hover:no-underline group">
+                Read my writing <ArrowRight className="ml-2 w-4 h-4 transition-transform group-hover:translate-x-1" />
               </Button>
             </div>
           </motion.div>
 
           <motion.div 
-            initial={{ opacity: 0, scale: 0.8 }}
+            initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.8, delay: 0.2 }}
-            className="relative flex justify-center"
+            transition={{ duration: 1, delay: 0.2, ease: "easeOut" }}
+            className="relative hidden md:block h-[600px] w-full"
           >
-            <div className="relative w-80 h-80 md:w-96 md:h-96">
-              <div className="absolute inset-0 bg-gradient-to-tr from-primary to-cyan-400 rounded-full blur-3xl opacity-20 animate-pulse" />
-              <img 
-                src={avatarImage} 
-                alt="Benjamin's Avatar" 
-                className="relative w-full h-full object-cover rounded-3xl border border-white/10 shadow-2xl rotate-3 hover:rotate-0 transition-transform duration-500"
-              />
-            </div>
+            <div className="absolute inset-0 border border-white/5 z-10" />
+            <div className="absolute -inset-4 border border-primary/20 z-0" />
+            <img 
+              src={heroImage} 
+              alt="Abstract Architectural Form" 
+              className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-1000 ease-in-out"
+            />
           </motion.div>
         </div>
 
@@ -125,62 +103,57 @@ export default function Home() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 1.5, duration: 1 }}
-          className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce text-muted-foreground"
+          className="absolute bottom-12 left-6 md:left-1/2 md:-translate-x-1/2 flex flex-col items-center gap-4"
         >
-          <ChevronDown />
+          <span className="text-[10px] uppercase tracking-[0.3em] text-muted-foreground rotate-90 md:rotate-0 origin-left md:origin-center">Scroll</span>
+          <div className="h-12 w-[1px] bg-gradient-to-b from-transparent via-primary to-transparent" />
         </motion.div>
       </section>
 
-      {/* About / Skills Section */}
-      <section id="about" className="py-24 bg-secondary/30">
+      {/* Expertise / Focus */}
+      <section className="py-24 border-t border-white/5 bg-white/[0.02]">
         <div className="container mx-auto px-6">
-          <div className="max-w-3xl mx-auto text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold font-display mb-4">Tech Stack & Tools</h2>
-            <p className="text-muted-foreground">
-              I work with a modern suite of tools to bring creative visions to life. 
-              Focusing on performance, accessibility, and scalability.
-            </p>
-          </div>
-          
-          <motion.div 
-            variants={container}
-            initial="hidden"
-            whileInView="show"
-            viewport={{ once: true }}
-            className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8 text-center"
-          >
-            {["React", "TypeScript", "Node.js", "Next.js", "Tailwind", "PostgreSQL", "AWS", "Framer Motion"].map((skill) => (
+          <div className="grid md:grid-cols-3 gap-12">
+            {expertise.map((item, i) => (
               <motion.div 
-                key={skill}
-                variants={item}
-                className="p-4 rounded-xl border border-white/5 bg-white/5 hover:bg-white/10 transition-colors"
+                key={i}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: i * 0.2 }}
+                className="space-y-4 group"
               >
-                <h3 className="font-semibold text-lg">{skill}</h3>
+                <div className="w-12 h-12 flex items-center justify-center rounded-full bg-white/5 text-primary group-hover:bg-primary group-hover:text-black transition-colors duration-300">
+                  {item.icon}
+                </div>
+                <h3 className="text-xl font-serif">{item.label}</h3>
+                <p className="text-muted-foreground text-sm leading-relaxed">
+                  {item.desc}
+                </p>
               </motion.div>
             ))}
-          </motion.div>
+          </div>
         </div>
       </section>
 
-      {/* Projects Section */}
-      <section id="projects" className="py-24">
+      {/* Selected Works */}
+      <section id="work" className="py-32">
         <div className="container mx-auto px-6">
-          <div className="flex justify-between items-end mb-12">
-            <div>
-              <h2 className="text-3xl md:text-4xl font-bold font-display mb-4">Featured Projects</h2>
-              <p className="text-muted-foreground max-w-xl">
-                A selection of projects that showcase my passion for building clean, 
-                efficient, and user-centric solutions.
-              </p>
-            </div>
-            <Button variant="ghost" className="hidden md:flex">
-              View All <ArrowRight className="ml-2 h-4 w-4" />
-            </Button>
-          </div>
+          <motion.div 
+            initial={{ opacity: 0 }}
+            whileInView={{ opacity: 1 }}
+            viewport={{ once: true }}
+            className="mb-20"
+          >
+            <h2 className="text-4xl md:text-5xl font-serif mb-6">Selected Initiatives</h2>
+            <p className="text-muted-foreground max-w-lg text-lg">
+              Side projects and initiatives I'm passionate about, ranging from consumer apps to industry analysis.
+            </p>
+          </motion.div>
 
-          <div className="grid md:grid-cols-2 gap-6">
+          <div className="flex flex-col">
             {projects.map((project, index) => (
-              <ProjectCardComponent 
+              <ProjectCard 
                 key={index}
                 index={index}
                 {...project}
@@ -190,26 +163,89 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Contact Section */}
-      <section id="contact" className="py-24 relative overflow-hidden">
-        <div className="absolute inset-0 bg-primary/5 z-0" />
-        <div className="container mx-auto px-6 relative z-10 text-center">
-          <h2 className="text-4xl md:text-6xl font-bold font-display mb-8">Let's work together.</h2>
-          <p className="text-xl text-muted-foreground mb-12 max-w-2xl mx-auto">
-            Have a project in mind? I'm always open to discussing new opportunities, 
-            creative ideas, or just having a chat.
-          </p>
-          <Button size="lg" className="h-16 px-8 text-lg rounded-full bg-foreground text-background hover:bg-foreground/90">
-            <Mail className="mr-2" /> Get in Touch
-          </Button>
-
-          <div className="mt-20 flex justify-center gap-8 text-muted-foreground">
-            <a href="#" className="hover:text-foreground transition-colors"><Github size={24} /></a>
-            <a href="#" className="hover:text-foreground transition-colors"><Linkedin size={24} /></a>
-            <a href="#" className="hover:text-foreground transition-colors"><Twitter size={24} /></a>
+      {/* About Section */}
+      <section id="about" className="py-32 bg-[#080808]">
+        <div className="container mx-auto px-6 grid md:grid-cols-2 gap-20 items-center">
+          <div className="space-y-8">
+            <h2 className="text-4xl md:text-5xl font-serif leading-tight">
+              Building ventures while pursuing <span className="text-primary italic">personal passions.</span>
+            </h2>
+            <div className="space-y-6 text-lg text-muted-foreground font-light leading-relaxed">
+              <p>
+                I operate at the intersection of product strategy, growth, and execution. 
+                With 5+ years in finance and tech, I've developed a rigorous approach to 
+                validating and scaling new business ideas.
+              </p>
+              <p>
+                When I'm not working on startups, you'll find me training for half 
+                Ironmans or finding balance on the waves. I believe that the discipline 
+                of endurance sports translates directly to the resilience needed in venture building.
+              </p>
+            </div>
+            
+            <div className="grid grid-cols-2 gap-6 pt-8">
+              <div className="p-6 border border-white/5 bg-white/[0.02]">
+                <h4 className="font-serif text-2xl mb-2">500k+</h4>
+                <p className="text-sm text-muted-foreground uppercase tracking-wider">Users Acquired</p>
+              </div>
+              <div className="p-6 border border-white/5 bg-white/[0.02]">
+                <h4 className="font-serif text-2xl mb-2">Top 100</h4>
+                <p className="text-sm text-muted-foreground uppercase tracking-wider">App Store Rank</p>
+              </div>
+            </div>
           </div>
           
-          <div className="mt-12 text-sm text-muted-foreground/50">
+          <div className="relative">
+            <div className="aspect-[4/5] bg-neutral-900 border border-white/5 p-8 flex flex-col justify-between">
+              <div className="space-y-2">
+                <MapPin className="text-primary mb-4" />
+                <h3 className="font-serif text-2xl">Based in Canada</h3>
+                <p className="text-muted-foreground">Operating Globally</p>
+              </div>
+              <div className="space-y-6">
+                <div className="flex items-center justify-between border-b border-white/10 pb-4">
+                  <span className="font-serif text-lg">Endurance Sports</span>
+                  <span className="text-muted-foreground text-sm">1/2 Ironman</span>
+                </div>
+                <div className="flex items-center justify-between border-b border-white/10 pb-4">
+                  <span className="font-serif text-lg">Surfing</span>
+                  <span className="text-muted-foreground text-sm">Enthusiast</span>
+                </div>
+                <div className="flex items-center justify-between border-b border-white/10 pb-4">
+                  <span className="font-serif text-lg">Writing</span>
+                  <span className="text-muted-foreground text-sm">Startup Theory</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Contact */}
+      <section id="connect" className="py-32 border-t border-white/5">
+        <div className="container mx-auto px-6 text-center">
+          <h2 className="text-5xl md:text-7xl font-serif mb-8">Let's build something.</h2>
+          <p className="text-xl text-muted-foreground mb-12 max-w-2xl mx-auto font-light">
+            Have a project in mind? I'm always open to discussing new opportunities, 
+            creative ideas, or just having a chat about the future of tech.
+          </p>
+          
+          <div className="flex flex-col md:flex-row gap-6 justify-center items-center">
+            <Button size="lg" className="h-16 px-10 text-lg rounded-none bg-white text-black hover:bg-white/90">
+              <Mail className="mr-2 w-5 h-5" /> Send me a message
+            </Button>
+            
+            <div className="flex gap-6 px-8">
+              <a href="#" className="p-4 border border-white/10 hover:border-primary hover:text-primary transition-all duration-300">
+                <Linkedin className="w-6 h-6" />
+              </a>
+              <a href="#" className="p-4 border border-white/10 hover:border-primary hover:text-primary transition-all duration-300">
+                <Twitter className="w-6 h-6" />
+              </a>
+            </div>
+          </div>
+
+          <div className="mt-32 text-sm text-muted-foreground/40 font-sans tracking-widest uppercase">
             © 2025 Benjamin Couture. All rights reserved.
           </div>
         </div>

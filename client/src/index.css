@@ -37,55 +37,43 @@
   --color-input: hsl(var(--input));
   --color-ring: hsl(var(--ring));
   
-  --color-chart-1: hsl(var(--chart-1));
-  --color-chart-2: hsl(var(--chart-2));
-  --color-chart-3: hsl(var(--chart-3));
-  --color-chart-4: hsl(var(--chart-4));
-  --color-chart-5: hsl(var(--chart-5));
-  
   --font-sans: 'Inter', sans-serif;
-  --font-display: 'Space Grotesk', sans-serif;
+  --font-serif: 'Libre Baskerville', serif;
   
-  --radius: 0.5rem;
+  --radius: 0rem; /* Sharp corners for editorial look */
 }
 
-/* Default to Dark Mode for this design */
 :root {
-  --background: 240 10% 3.9%;
-  --foreground: 0 0% 98%;
+  /* Dark Editorial Theme */
+  --background: 0 0% 5%;       /* #0d0d0d */
+  --foreground: 40 20% 94%;    /* #f4f1ea - soft cream text */
   
-  --card: 240 10% 3.9%;
-  --card-foreground: 0 0% 98%;
+  --card: 0 0% 7%;
+  --card-foreground: 40 20% 94%;
   
-  --popover: 240 10% 3.9%;
-  --popover-foreground: 0 0% 98%;
+  --popover: 0 0% 7%;
+  --popover-foreground: 40 20% 94%;
   
-  --primary: 263.4 70% 50.4%; /* Vivid Purple */
-  --primary-foreground: 210 40% 98%;
+  --primary: 35 44% 63%;       /* #C8A27A - Muted Gold */
+  --primary-foreground: 0 0% 10%;
   
-  --secondary: 240 3.7% 15.9%;
-  --secondary-foreground: 0 0% 98%;
+  --secondary: 0 0% 12%;
+  --secondary-foreground: 40 20% 94%;
   
-  --muted: 240 3.7% 15.9%;
-  --muted-foreground: 240 5% 64.9%;
+  --muted: 0 0% 12%;
+  --muted-foreground: 0 0% 60%;
   
-  --accent: 240 3.7% 15.9%;
-  --accent-foreground: 0 0% 98%;
+  --accent: 35 44% 63%;
+  --accent-foreground: 0 0% 10%;
   
   --destructive: 0 62.8% 30.6%;
   --destructive-foreground: 0 0% 98%;
   
-  --border: 240 3.7% 15.9%;
-  --input: 240 3.7% 15.9%;
-  --ring: 240 4.9% 83.9%;
+  --border: 0 0% 15%;
+  --input: 0 0% 15%;
+  --ring: 35 44% 63%;
   
-  --chart-1: 220 70% 50%;
-  --chart-2: 160 60% 45%;
-  --chart-3: 30 80% 55%;
-  --chart-4: 280 65% 60%;
-  --chart-5: 340 75% 55%;
-  
-  --radius: 0.75rem;
+  --radius: 0rem;
 }
 
 @layer base {
@@ -94,13 +82,10 @@
   }
   body {
     @apply font-sans antialiased bg-background text-foreground;
-    /* Add a subtle grain or gradient if desired, keeping it clean for now */
-    background-image: radial-gradient(circle at 50% 0%, hsl(263 70% 50% / 0.15), transparent 70%);
-    background-attachment: fixed;
   }
   
   h1, h2, h3, h4, h5, h6 {
-    @apply font-display tracking-tight;
+    @apply font-serif tracking-tight;
   }
 }
 
@@ -109,12 +94,7 @@
     text-wrap: balance;
   }
   
-  /* Custom Glow Utilities */
-  .glow-text {
-    text-shadow: 0 0 20px hsla(var(--primary), 0.5);
-  }
-  
-  .glass-card {
-    @apply bg-card/50 backdrop-blur-xl border border-white/10;
+  .elegant-card {
+    @apply bg-card border-l border-white/10 hover:border-primary transition-colors duration-500;
   }
 }
