@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Mail, Linkedin, TrendingUp, Globe, Briefcase } from "lucide-react";
+import { ArrowRight, Mail, Linkedin, TrendingUp, Globe, Briefcase, MapPin } from "lucide-react";
 import heroImage from "@assets/Ben_1763609736848.jpg";
 import { ProjectCard } from "@/components/project-card";
 
