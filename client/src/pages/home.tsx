@@ -26,7 +26,7 @@ export default function Home() {
   const expertise = [
     { icon: <TrendingUp className="w-5 h-5" />, label: "Fintech", desc: "Financial Innovation" },
     { icon: <Globe className="w-5 h-5" />, label: "Climatetech", desc: "Sustainable Solutions" },
-    { icon: <Briefcase className="w-5 h-5" />, label: "AI Ventures", desc: "Applied Machine Learning" },
+    { icon: <Briefcase className="w-5 h-5" />, label: "AI", desc: "Applied Machine Learning" },
   ];
 
   return (
