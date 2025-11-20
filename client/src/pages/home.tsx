@@ -20,7 +20,8 @@ export default function Home() {
     {
       title: "Substack",
       category: "Newsletter",
-      description: "Writing about tech, startups, and markets. I like making yearly predictions."
+      description: "Writing about tech, startups, and markets. I like making yearly predictions.",
+      link: "https://benjamincouture.substack.com/"
     }
   ];
 
