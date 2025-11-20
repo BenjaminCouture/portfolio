@@ -72,15 +72,6 @@ export default function Home() {
               Chief of Staff at Diagram. Helped launch startups across fintech, climatetech, and AI. 
               Led growth for an app that hit 500k+ users.
             </p>
-
-            <div className="flex gap-6 pt-4">
-              <Button size="lg" className="rounded-none bg-white text-black hover:bg-white/90 h-14 px-8 font-sans uppercase tracking-wide text-sm">
-                View Ventures
-              </Button>
-              <Button size="lg" variant="link" className="text-white h-14 px-0 font-sans uppercase tracking-wide text-sm hover:text-primary hover:no-underline group">
-                Read my writing <ArrowRight className="ml-2 w-4 h-4 transition-transform group-hover:translate-x-1" />
-              </Button>
-            </div>
           </motion.div>
 
           <motion.div 
