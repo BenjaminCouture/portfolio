@@ -56,8 +56,8 @@ export default function Home() {
             <a href="#about" className="hover:text-foreground transition-colors">About</a>
             <a href="#connect" className="hover:text-foreground transition-colors">Connect</a>
           </div>
-          <Button variant="outline" className="rounded-none border-white/20 hover:bg-white/5 hover:text-primary transition-colors font-sans uppercase text-xs tracking-widest px-6">
-            Get in touch
+          <Button asChild variant="outline" className="rounded-none border-white/20 hover:bg-white/5 hover:text-primary transition-colors font-sans uppercase text-xs tracking-widest px-6">
+            <a href="mailto:mbenjamincouture@gmail.com">Get in touch</a>
           </Button>
         </div>
       </nav>
