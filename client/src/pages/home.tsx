@@ -1,8 +1,20 @@
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Mail, Linkedin, Twitter, ChevronDown, MapPin, Briefcase, TrendingUp, Globe } from "lucide-react";
+import { ArrowRight, Mail, Linkedin, TrendingUp, Globe, Briefcase } from "lucide-react";
 import heroImage from "@assets/Ben_1763609736848.jpg";
 import { ProjectCard } from "@/components/project-card";
+
+// Custom X (Twitter) Logo component since standard icons might be the old bird
+const XLogo = ({ className }: { className?: string }) => (
+  <svg 
+    viewBox="0 0 24 24" 
+    aria-hidden="true" 
+    className={className} 
+    fill="currentColor"
+  >
+    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+  </svg>
+);
 
 export default function Home() {
   const projects = [
@@ -219,11 +231,11 @@ export default function Home() {
             </Button>
             
             <div className="flex gap-6 px-8">
-              <a href="#" className="p-4 border border-white/10 hover:border-primary hover:text-primary transition-all duration-300">
+              <a href="https://www.linkedin.com/in/benjamincout/" target="_blank" rel="noopener noreferrer" className="p-4 border border-white/10 hover:border-primary hover:text-primary transition-all duration-300">
                 <Linkedin className="w-6 h-6" />
               </a>
-              <a href="#" className="p-4 border border-white/10 hover:border-primary hover:text-primary transition-all duration-300">
-                <Twitter className="w-6 h-6" />
+              <a href="https://x.com/BenjaminCout" target="_blank" rel="noopener noreferrer" className="p-4 border border-white/10 hover:border-primary hover:text-primary transition-all duration-300">
+                <XLogo className="w-6 h-6" />
               </a>
             </div>
           </div>
