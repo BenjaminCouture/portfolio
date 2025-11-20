@@ -65,7 +65,7 @@ export default function Home() {
             
             <h1 className="text-5xl md:text-7xl lg:text-8xl font-serif leading-[1.1]">
               I help build products <br/>
-              <span className="text-muted-foreground italic font-light">from 0 to 1.</span>
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-amber-200 to-primary italic font-light">from 0 to 1.</span>
             </h1>
             
             <p className="text-xl md:text-2xl text-muted-foreground font-light max-w-xl leading-relaxed">
@@ -85,7 +85,7 @@ export default function Home() {
             <img 
               src={heroImage} 
               alt="Benjamin Couture" 
-              className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-1000 ease-in-out"
+              className="w-full h-full object-cover transition-all duration-1000 ease-in-out"
             />
           </motion.div>
         </div>
