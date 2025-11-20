@@ -89,16 +89,6 @@ export default function Home() {
             />
           </motion.div>
         </div>
-
-        <motion.div 
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ delay: 1.5, duration: 1 }}
-          className="absolute bottom-12 left-6 md:left-1/2 md:-translate-x-1/2 flex flex-col items-center gap-4"
-        >
-          <span className="text-[10px] uppercase tracking-[0.3em] text-muted-foreground rotate-90 md:rotate-0 origin-left md:origin-center">Scroll</span>
-          <div className="h-12 w-[1px] bg-gradient-to-b from-transparent via-primary to-transparent" />
-        </motion.div>
       </section>
 
       {/* Expertise / Focus */}
