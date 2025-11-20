@@ -64,12 +64,12 @@ export default function Home() {
             </div>
             
             <h1 className="text-5xl md:text-7xl lg:text-8xl font-serif leading-[1.1]">
-              I build products <br/>
+              I help build products <br/>
               <span className="text-muted-foreground italic font-light">from 0 to 1.</span>
             </h1>
             
             <p className="text-xl md:text-2xl text-muted-foreground font-light max-w-xl leading-relaxed">
-              Chief of Staff at Diagram. Helped launch startups across fintech, climatetech, and AI. 
+              Chief of Staff at Diagram. Helping launch startups across fintech, climatetech, and AI. 
               Led growth for an app that hit 500k+ users.
             </p>
           </motion.div>
@@ -153,14 +153,14 @@ export default function Home() {
             </h2>
             <div className="space-y-6 text-lg text-muted-foreground font-light leading-relaxed">
               <p>
-                I operate at the intersection of product strategy, growth, and execution. 
-                With 5+ years in finance and tech, I've developed a rigorous approach to 
+                I work at the intersection of product strategy, growth, and execution. 
+                With 5+ years in finance and tech, I've developed a structured approach to 
                 validating and scaling new business ideas.
               </p>
               <p>
                 When I'm not working on startups, you'll find me training for half 
                 Ironmans or finding balance on the waves. I believe that the discipline 
-                of endurance sports translates directly to the resilience needed in venture building.
+                of endurance sports translates directly to the persistence needed in venture building.
               </p>
             </div>
             
@@ -205,10 +205,10 @@ export default function Home() {
       {/* Contact */}
       <section id="connect" className="py-32 border-t border-white/5">
         <div className="container mx-auto px-6 text-center">
-          <h2 className="text-5xl md:text-7xl font-serif mb-8">Let's build something.</h2>
+          <h2 className="text-5xl md:text-7xl font-serif mb-8">Let's connect.</h2>
           <p className="text-xl text-muted-foreground mb-12 max-w-2xl mx-auto font-light">
             Have a project in mind? I'm always open to discussing new opportunities, 
-            creative ideas, or just having a chat about the future of tech.
+            creative ideas, or just having a chat.
           </p>
           
           <div className="flex flex-col md:flex-row gap-6 justify-center items-center">
