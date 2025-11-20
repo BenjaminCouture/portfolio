@@ -61,7 +61,6 @@ export default function Home() {
           </Button>
         </div>
       </nav>
-
       {/* Hero Section */}
       <section className="relative min-h-screen flex items-center pt-20">
         <div className="container mx-auto px-6 grid md:grid-cols-[1.2fr_0.8fr] gap-16 items-center">
@@ -104,7 +103,6 @@ export default function Home() {
           </motion.div>
         </div>
       </section>
-
       {/* Expertise / Focus */}
       <section className="py-24 border-t border-white/5 bg-white/[0.02]">
         <div className="container mx-auto px-6">
@@ -130,7 +128,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* Selected Works */}
       <section id="work" className="py-32">
         <div className="container mx-auto px-6">
@@ -157,7 +154,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* About Section */}
       <section id="about" className="py-32 bg-[#080808]">
         <div className="container mx-auto px-6 grid md:grid-cols-2 gap-20 items-center">
@@ -194,7 +190,7 @@ export default function Home() {
             <div className="aspect-[4/5] bg-neutral-900 border border-white/5 p-8 flex flex-col justify-between">
               <div className="space-y-2">
                 <MapPin className="text-primary mb-4" />
-                <h3 className="font-serif text-2xl">Based in Canada</h3>
+                <h3 className="font-serif text-2xl">Based in Montreal</h3>
                 <p className="text-muted-foreground">Operating Globally</p>
               </div>
               <div className="space-y-6">
@@ -215,7 +211,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* Contact */}
       <section id="connect" className="py-32 border-t border-white/5">
         <div className="container mx-auto px-6 text-center">
