@@ -226,8 +226,10 @@ export default function Home() {
           </p>
           
           <div className="flex flex-col md:flex-row gap-6 justify-center items-center">
-            <Button size="lg" className="h-16 px-10 text-lg rounded-none bg-white text-black hover:bg-white/90">
-              <Mail className="mr-2 w-5 h-5" /> Send me a message
+            <Button asChild size="lg" className="h-16 px-10 text-lg rounded-none bg-white text-black hover:bg-white/90">
+              <a href="mailto:mbenjamincouture@gmail.com">
+                <Mail className="mr-2 w-5 h-5" /> Send me a message
+              </a>
             </Button>
             
             <div className="flex gap-6 px-8">
