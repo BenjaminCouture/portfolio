@@ -186,7 +186,6 @@ export default function Home() {
               <div className="space-y-6">
                 <div className="flex items-center justify-between border-b border-white/10 pb-4">
                   <span className="font-serif text-lg">Endurance Sports</span>
-                  <span className="text-muted-foreground text-sm">1/2 Ironman</span>
                 </div>
                 <div className="flex items-center justify-between border-b border-white/10 pb-4">
                   <span className="font-serif text-lg">Surfing</span>
