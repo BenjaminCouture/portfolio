@@ -138,9 +138,7 @@ export default function Home() {
             className="mb-20"
           >
             <h2 className="text-4xl md:text-5xl font-serif mb-6">Selected Initiatives</h2>
-            <p className="text-muted-foreground max-w-lg text-lg">
-              Side projects and initiatives I'm passionate about, ranging from consumer apps to industry analysis.
-            </p>
+            <p className="text-muted-foreground max-w-lg text-lg">Side projects and initiatives I'm currently passionate about.</p>
           </motion.div>
 
           <div className="flex flex-col">
