@@ -160,11 +160,7 @@ export default function Home() {
               Building ventures while pursuing <span className="text-primary italic">personal passions.</span>
             </h2>
             <div className="space-y-6 text-lg text-muted-foreground font-light leading-relaxed">
-              <p>
-                I work at the intersection of product strategy, growth, and execution. 
-                With 5+ years in finance and tech, I've developed a structured approach to 
-                validating and scaling new business ideas.
-              </p>
+              <p>I work at the intersection of product strategy, growth, and execution. With 5+ years in finance and tech, I've developed a skillset to validate and scale startups from 0 to 1.</p>
               <p>
                 When I'm not working on startups, you'll find me training for half 
                 Ironmans or finding balance on the waves. I believe that the discipline 
