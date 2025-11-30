@@ -194,7 +194,7 @@ export default function Home() {
                 </div>
                 <div className="flex items-center justify-between border-b border-white/10 pb-4">
                   <span className="font-serif text-lg">Writing</span>
-                  <span className="text-muted-foreground text-sm">Startup Theory</span>
+                  <span className="text-muted-foreground text-sm">Startups</span>
                 </div>
               </div>
             </div>
