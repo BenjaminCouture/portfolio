@@ -161,7 +161,7 @@ export default function Home() {
             </h2>
             <div className="space-y-6 text-lg text-muted-foreground font-light leading-relaxed">
               <p>I work at the intersection of product strategy, growth, and execution. With 5+ years in finance and tech, I've developed a skillset to validate and grow early-stage startups.</p>
-              <p>When I'm not working on startups, you'll find me training for Ironmans or chasing waves in Latin America. I believe that the discipline of challenging sports translates directly to the persistence needed in venture building.</p>
+              <p>When I'm not working on my laptop, you'll find me training for Ironmans or chasing waves in remote beaches. I believe that the discipline of sports translates directly to the persistence needed in venture building.</p>
             </div>
             
             <div className="grid grid-cols-2 gap-6 pt-8">
