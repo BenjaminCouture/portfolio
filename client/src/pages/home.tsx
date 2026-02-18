@@ -82,7 +82,7 @@ export default function Home() {
             </h1>
             
             <p className="text-xl md:text-2xl text-muted-foreground font-light max-w-xl leading-relaxed">
-              Chief of Staff at Diagram. Helping launch startups across fintech, climatetech, and AI. 
+              Venture Builder at Diagram. Helping launch startups across fintech, climatetech, and AI. 
               Led growth for an app that hit 500k+ users.
             </p>
           </motion.div>
