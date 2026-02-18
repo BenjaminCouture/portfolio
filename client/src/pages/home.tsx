@@ -38,7 +38,7 @@ export default function Home() {
   ];
 
   const expertise = [
-    { icon: <Globe className="w-5 h-5" />, label: "Energy Transition", desc: "Sustainable Solutions" },
+    { icon: <Globe className="w-5 h-5" />, label: "ClimateTech", desc: "Sustainable Solutions" },
     { icon: <Briefcase className="w-5 h-5" />, label: "AI", desc: "Applied Machine Learning" },
   ];
 
@@ -81,8 +81,8 @@ export default function Home() {
             </h1>
             
             <p className="text-xl md:text-2xl text-muted-foreground font-light max-w-xl leading-relaxed">
-              Venture Builder at Diagram. Helping launch startups across energy transition and AI. 
-              Led growth for an app that hit 500k+ users.
+              Venture Builder at Diagram. Helping launch startups across ClimateTech and AI. 
+              Led growth for an app that hit 500k+ users and 6-figures in annual revenue.
             </p>
           </motion.div>
 
