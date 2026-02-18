@@ -38,8 +38,7 @@ export default function Home() {
   ];
 
   const expertise = [
-    { icon: <TrendingUp className="w-5 h-5" />, label: "Fintech", desc: "Financial Innovation" },
-    { icon: <Globe className="w-5 h-5" />, label: "Climatetech", desc: "Sustainable Solutions" },
+    { icon: <Globe className="w-5 h-5" />, label: "Energy Transition", desc: "Sustainable Solutions" },
     { icon: <Briefcase className="w-5 h-5" />, label: "AI", desc: "Applied Machine Learning" },
   ];
 
@@ -82,7 +81,7 @@ export default function Home() {
             </h1>
             
             <p className="text-xl md:text-2xl text-muted-foreground font-light max-w-xl leading-relaxed">
-              Venture Builder at Diagram. Helping launch startups across fintech, climatetech, and AI. 
+              Venture Builder at Diagram. Helping launch startups across energy transition and AI. 
               Led growth for an app that hit 500k+ users.
             </p>
           </motion.div>
@@ -106,9 +105,9 @@ export default function Home() {
       {/* Expertise / Focus */}
       <section className="py-24 border-t border-white/5 bg-white/[0.02]">
         <div className="container mx-auto px-6">
-          <div className="grid md:grid-cols-3 gap-12">
+          <div className="grid md:grid-cols-2 gap-12 max-w-4xl mx-auto">
             {expertise.map((item, i) => (
-              <motion.div 
+              <motion.div  
                 key={i}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
