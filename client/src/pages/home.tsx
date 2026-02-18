@@ -113,15 +113,17 @@ export default function Home() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.2 }}
-                className="space-y-4 group"
+                className="space-y-4 group flex flex-col items-start"
               >
                 <div className="w-12 h-12 flex items-center justify-center rounded-full bg-white/5 text-primary group-hover:bg-primary group-hover:text-black transition-colors duration-300">
                   {item.icon}
                 </div>
-                <h3 className="text-xl font-serif">{item.label}</h3>
-                <p className="text-muted-foreground text-sm leading-relaxed">
-                  {item.desc}
-                </p>
+                <div className="space-y-2">
+                  <h3 className="text-xl font-serif">{item.label}</h3>
+                  <p className="text-muted-foreground text-sm leading-relaxed">
+                    {item.desc}
+                  </p>
+                </div>
               </motion.div>
             ))}
           </div>
