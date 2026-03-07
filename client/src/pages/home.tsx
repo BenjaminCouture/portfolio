@@ -105,7 +105,7 @@ export default function Home() {
       {/* Expertise / Focus */}
       <section className="py-24 border-t border-white/5 bg-white/[0.02]">
         <div className="container mx-auto px-6">
-          <div className="grid md:grid-cols-2 gap-12 max-w-4xl mx-auto">
+          <div className="flex flex-wrap justify-center gap-12 max-w-4xl mx-auto">
             {expertise.map((item, i) => (
               <motion.div  
                 key={i}
@@ -113,7 +113,7 @@ export default function Home() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.2 }}
-                className="space-y-4 group flex flex-col items-start"
+                className="space-y-4 group flex flex-col items-center text-center w-48"
               >
                 <div className="w-12 h-12 flex items-center justify-center rounded-full bg-white/5 text-primary group-hover:bg-primary group-hover:text-black transition-colors duration-300">
                   {item.icon}
