@@ -155,7 +155,7 @@ export default function Home() {
       </section>
       {/* About Section */}
       <section id="about" className="py-32 bg-[#080808]">
-        <div className="container mx-auto px-6 grid md:grid-cols-2 gap-20 items-end">
+        <div className="container mx-auto px-6 grid md:grid-cols-2 gap-20 items-start">
           <div className="space-y-8">
             <h2 className="text-4xl md:text-5xl font-serif leading-tight">
               Building ventures while pursuing <span className="text-primary italic">personal projects.</span>
@@ -178,7 +178,7 @@ export default function Home() {
           </div>
           
           <div className="relative">
-            <div className="aspect-[4/5] bg-neutral-900 border border-white/5 p-8 flex flex-col justify-between">
+            <div className="bg-neutral-900 border border-white/5 p-8 flex flex-col gap-8">
               <div className="space-y-2">
                 <MapPin className="text-primary mb-4" />
                 <h3 className="font-serif text-2xl">Based in Montreal</h3>
