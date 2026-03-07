@@ -155,10 +155,10 @@ export default function Home() {
       </section>
       {/* About Section */}
       <section id="about" className="py-32 bg-[#080808]">
-        <div className="container mx-auto px-6 grid md:grid-cols-2 gap-20 items-center">
+        <div className="container mx-auto px-6 grid md:grid-cols-2 gap-20 items-end">
           <div className="space-y-8">
             <h2 className="text-4xl md:text-5xl font-serif leading-tight">
-              Building ventures while pursuing <span className="text-primary italic">personal passions.</span>
+              Building ventures while pursuing <span className="text-primary italic">personal projects.</span>
             </h2>
             <div className="space-y-6 text-lg text-muted-foreground font-light leading-relaxed">
               <p>I work at the intersection of product strategy, growth, and execution. With 5+ years in finance and tech, I've developed a skillset to validate and grow early-stage startups.</p>
