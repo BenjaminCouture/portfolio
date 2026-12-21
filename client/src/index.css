@@ -37,43 +37,43 @@
   --color-input: hsl(var(--input));
   --color-ring: hsl(var(--ring));
   
-  --font-sans: 'Inter', sans-serif;
-  --font-serif: 'Libre Baskerville', serif;
+  --font-sans: 'Newsreader', Georgia, serif;
+  --font-serif: 'Bricolage Grotesque', sans-serif;
   
-  --radius: 0rem; /* Sharp corners for editorial look */
+  --radius: 0.5rem;
 }
 
 :root {
-  /* Dark Editorial Theme */
-  --background: 0 0% 5%;       /* #0d0d0d */
-  --foreground: 40 20% 94%;    /* #f4f1ea - soft cream text */
-  
-  --card: 0 0% 7%;
-  --card-foreground: 40 20% 94%;
-  
-  --popover: 0 0% 7%;
-  --popover-foreground: 40 20% 94%;
-  
-  --primary: 217 91% 60%;       /* Electric Blue */
-  --primary-foreground: 0 0% 10%;
-  
-  --secondary: 0 0% 12%;
-  --secondary-foreground: 40 20% 94%;
-  
-  --muted: 0 0% 12%;
-  --muted-foreground: 0 0% 60%;
-  
-  --accent: 35 44% 63%;
-  --accent-foreground: 0 0% 10%;
-  
-  --destructive: 0 62.8% 30.6%;
+  /* Warm paper, dark ink, one accent */
+  --background: 40 44% 95%;
+  --foreground: 24 15% 14%;
+
+  --card: 40 44% 97%;
+  --card-foreground: 24 15% 14%;
+
+  --popover: 40 44% 97%;
+  --popover-foreground: 24 15% 14%;
+
+  --primary: 12 72% 45%;
+  --primary-foreground: 40 44% 97%;
+
+  --secondary: 38 28% 89%;
+  --secondary-foreground: 24 15% 14%;
+
+  --muted: 38 28% 89%;
+  --muted-foreground: 24 9% 36%;
+
+  --accent: 38 28% 89%;
+  --accent-foreground: 24 15% 14%;
+
+  --destructive: 0 62.8% 40%;
   --destructive-foreground: 0 0% 98%;
-  
-  --border: 0 0% 15%;
-  --input: 0 0% 15%;
-  --ring: 35 44% 63%;
-  
-  --radius: 0rem;
+
+  --border: 34 20% 82%;
+  --input: 34 20% 82%;
+  --ring: 12 72% 45%;
+
+  --radius: 0.5rem;
 }
 
 @layer base {
@@ -92,9 +92,5 @@
 @layer utilities {
   .text-balance {
     text-wrap: balance;
-  }
-  
-  .elegant-card {
-    @apply bg-card border-l border-white/10 hover:border-primary transition-colors duration-500;
   }
 }
