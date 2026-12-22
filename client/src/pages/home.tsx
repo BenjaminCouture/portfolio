@@ -93,7 +93,7 @@ export default function Home() {
 
       <section className="mt-16">
         <h2 className="text-2xl mb-4">Get in touch</h2>
-        <p>Always happy to talk startups, acquisitions or surf spots.</p>
+        <p>Always happy to talk startups, business, VO2 max or surf spots.</p>
         <p className="mt-4 flex gap-6">
           {elsewhere.map((item) => (
             <TextLink key={item.label} href={item.href}>
