@@ -42,11 +42,10 @@ export default function Home() {
   return (
     <main className="mx-auto max-w-2xl px-6 py-16 md:py-24 text-lg leading-relaxed">
       <header className="flex flex-col-reverse gap-8 sm:flex-row sm:items-end sm:justify-between">
-        <h1 className="text-5xl md:text-6xl leading-[1.05]">
-          Hey, I'm
-          <br />
-          Benjamin.
-        </h1>
+        <div>
+          <h1 className="text-4xl md:text-5xl leading-[1.05]">Benjamin Couture</h1>
+          <p className="mt-3 text-xl text-muted-foreground">Venture Builder at Diagram</p>
+        </div>
         <img
           src={photo}
           alt="Benjamin Couture"
@@ -56,8 +55,12 @@ export default function Home() {
 
       <div className="mt-10 space-y-5">
         <p>
-          I help get startups off the ground. These days that's at Diagram, as a venture
-          builder working on climate tech and AI.
+          At Diagram, my job is to help build new startups from the ground up, with a
+          focus on climate tech and AI.
+        </p>
+        <p>
+          I'm also looking into entrepreneurship through acquisition (ETA): buying an
+          existing business and running it.
         </p>
         <p>
           Before this, I led growth for an app that passed 500k users, cracked the App
@@ -71,7 +74,7 @@ export default function Home() {
       </div>
 
       <section className="mt-16">
-        <h2 className="text-2xl mb-6">Stuff I'm working on</h2>
+        <h2 className="text-2xl mb-6">Side projects</h2>
         <ul className="space-y-6">
           {projects.map((project) => (
             <li key={project.title}>
@@ -89,8 +92,8 @@ export default function Home() {
       </section>
 
       <section className="mt-16">
-        <h2 className="text-2xl mb-4">Say hi</h2>
-        <p>Got an idea, a question, or a good surf spot? I'd love to hear it.</p>
+        <h2 className="text-2xl mb-4">Get in touch</h2>
+        <p>Always happy to talk startups, acquisitions or surf spots.</p>
         <p className="mt-4 flex gap-6">
           {elsewhere.map((item) => (
             <TextLink key={item.label} href={item.href}>
