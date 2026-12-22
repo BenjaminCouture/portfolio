@@ -43,8 +43,8 @@ const linkStyle = "underline decoration-primary/40 underline-offset-4 transition
 export default function Home() {
   return (
     <MotionConfig reducedMotion="user">
-      <main className="mx-auto max-w-4xl px-6 py-16 text-[15px] leading-7 md:py-28">
-        <header className="flex items-start justify-between gap-6">
+      <main className="mx-auto max-w-2xl px-6 py-16 text-[15px] leading-7 md:py-28">
+        <header className="flex items-center justify-between gap-6">
           <Reveal>
             <h1 className="text-3xl md:text-4xl">Benjamin Couture</h1>
             <p className="mt-2 text-muted-foreground">Venture Builder at Diagram</p>
@@ -54,35 +54,35 @@ export default function Home() {
           </Reveal>
         </header>
 
-        <div className="mt-16 space-y-8 md:mt-24">
-          <Reveal className="md:w-3/5">
+        <div className="mt-12 space-y-6">
+          <Reveal>
             <p>
               At Diagram, my job is to help build new startups from the ground up, with a focus on
               climate tech and AI.
             </p>
           </Reveal>
-          <Reveal className="md:ml-auto md:w-3/5">
+          <Reveal>
             <p>
               I'm also looking into entrepreneurship through acquisition (ETA): buying an existing
               business and improving it through an AI lens.
             </p>
           </Reveal>
-          <Reveal className="md:w-3/5">
+          <Reveal>
             <p>
-              Previously, I led growth &amp; operations for two consumer startups, one in crypto and
+              Previously, I led growth &amp; operations for two consumer tech startups, one in crypto and
               one in AI, passing 500k users, cracking the App Store Top 100 and making six figures a
               year. I've spent 5+ years in finance and tech.
             </p>
           </Reveal>
         </div>
 
-        <section className="mt-24 md:mt-32">
+        <section className="mt-20">
           <h2 className="mb-8 text-muted-foreground">Side projects</h2>
-          <ul className="grid gap-8 md:grid-cols-3">
+          <ul className="space-y-8">
             {projects.map(({ title, description, link }, i) => (
               <li key={title}>
-                <Reveal delay={i * 0.12} className="h-full border-t border-border pt-4">
-                  <h3 className="mb-2 font-semibold">
+                <Reveal delay={i * 0.12} className="border-t border-border pt-4">
+                  <h3 className="mb-1 font-semibold">
                     {link ? (
                       <a href={link} target="_blank" rel="noopener noreferrer" className={linkStyle}>
                         {title}
@@ -98,7 +98,7 @@ export default function Home() {
           </ul>
         </section>
 
-        <Reveal className="mt-24 md:ml-auto md:mt-32 md:w-3/5">
+        <Reveal className="mt-20">
           <svg viewBox="0 0 64 12" className="mb-4 w-16 text-primary" aria-hidden="true">
             <motion.path
               d="M0 6 Q8 0 16 6 T32 6 T48 6 T64 6"
@@ -117,7 +117,7 @@ export default function Home() {
           </p>
         </Reveal>
 
-        <footer className="mt-24 md:mt-32">
+        <footer className="mt-20">
           <h2 className="mb-2 text-muted-foreground">Get in touch</h2>
           <p>Always happy to talk startups, business, VO2 max or surf spots.</p>
           <p className="mt-4 flex gap-6">
