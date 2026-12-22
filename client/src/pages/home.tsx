@@ -63,9 +63,9 @@ export default function Home() {
           existing business and improving it through an AI lens.
         </p>
         <p>
-          Before this, I led growth for an app that passed 500k users, cracked the App
-          Store Top 100 and made six figures a year. I've spent 5+ years in finance and
-          tech.
+          I've built two consumer tech products, one in crypto and one in AI, passing 500k
+          users, cracking the App Store Top 100 and making six figures a year. I've spent
+          5+ years in finance and tech.
         </p>
         <p>
           I live in Montreal. When I'm not on my laptop, I'm probably training for an
