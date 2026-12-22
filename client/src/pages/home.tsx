@@ -121,7 +121,8 @@ export default function Home() {
         <section className="border-y-2 border-foreground">
           <Reveal className="mx-auto max-w-5xl px-6 py-24 text-center">
             <p className="text-2xl leading-[1.9] md:text-4xl md:leading-[1.9]">
-              I've built two consumer tech products, one in crypto and one in AI, passing{" "}
+              Previously, I led growth &amp; operations for two consumer startups, one in
+              crypto and one in AI, passing{" "}
               <Mark>500k users</Mark>, cracking the <Mark>App Store Top 100</Mark> and making{" "}
               <Mark>six figures</Mark> a year.
             </p>
