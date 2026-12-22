@@ -44,7 +44,7 @@
 }
 
 :root {
-  /* White, black ink, one orange accent */
+  /* White, black ink, one cool blue accent */
   --background: 0 0% 100%;
   --foreground: 0 0% 8%;
 
@@ -54,7 +54,7 @@
   --popover: 0 0% 100%;
   --popover-foreground: 24 15% 14%;
 
-  --primary: 22 95% 40%;
+  --primary: 205 80% 38%;
   --primary-foreground: 0 0% 100%;
 
   --secondary: 0 0% 94%;
@@ -71,7 +71,7 @@
 
   --border: 0 0% 85%;
   --input: 0 0% 85%;
-  --ring: 22 95% 40%;
+  --ring: 205 80% 38%;
 
   --radius: 0.5rem;
 }
@@ -93,16 +93,4 @@
   .text-balance {
     text-wrap: balance;
   }
-}
-
-.ticker {
-  animation: ticker 30s linear infinite;
-}
-
-@keyframes ticker {
-  to { transform: translateX(-50%); }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .ticker { animation: none; }
 }
