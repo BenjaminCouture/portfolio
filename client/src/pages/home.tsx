@@ -6,8 +6,8 @@ const interests = ["startups", "acquisitions", "AI", "climate tech", "Ironman", 
 
 const projects = [
   {
-    title: "An AI endurance coach",
-    description: "An app that gives triathletes training plans that adapt as they go. Building it now.",
+    title: "AI endurance coach (WIP)",
+    description: "An app that gives triathletes training plans that adapt as they go.",
     place: "md:col-span-5 md:-rotate-2",
   },
   {
