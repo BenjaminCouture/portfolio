@@ -60,7 +60,7 @@ export default function Home() {
         </p>
         <p>
           I'm also looking into entrepreneurship through acquisition (ETA): buying an
-          existing business and running it.
+          existing business and improving it through an AI lens.
         </p>
         <p>
           Before this, I led growth for an app that passed 500k users, cracked the App
